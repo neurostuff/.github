@@ -1,6 +1,6 @@
 # Welcome!
 
-**Open infrastructure for reproducible neuroimaging data synthesis**
+**Mission: Open infrastructure for reproducible neuroimaging data synthesis**
 
 Neurostuff is an ecosystem of interoperable tools, databases, and workflows designed to support large-scale, reproducible synthesis of the neuroimaging literature.
 The ecosystem integrates data curation, statistical modeling, and execution environments into a unified, extensible platform for coordinate- and image-based meta-analysis.
